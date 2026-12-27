@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "everxcloud-mcp"
+version = "0.1.0"
+description = "MCP server that lets an AI agent find a cloud GPU to rent: live EverXCloud prices per GPU-hour, GPU catalog and steps to rent. Read-only, no key."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "EverXCloud", email = "contact@everxcloud.ai" }]
+keywords = ["mcp", "mcp-server", "model-context-protocol", "gpu", "gpu-rental", "cloud-gpu", "ai-agents", "nvidia-b300"]
+classifiers = ["Development Status :: 4 - Beta", "Intended Audience :: Developers", "Programming Language :: Python :: 3", "Topic :: Scientific/Engineering :: Artificial Intelligence"]
+
+[project.urls]
+Homepage = "https://everxcloud.ai/en/developers?utm_source=pypi&utm_medium=social&utm_campaign=mcp"
+"Price list for agents" = "https://everxcloud.ai/pricing.md"
+
+[project.scripts]
+everxcloud-mcp = "everxcloud_mcp:main"
