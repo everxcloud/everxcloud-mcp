@@ -44,6 +44,8 @@ If your client accepts remote servers, nothing needs to be installed: use `https
 | `list_gpu_models` | GPU catalog: name, memory, architecture, vendor. |
 | `how_to_rent` | Sign-up link, rental modes, API documentation. |
 
+The same prices for people: [live GPU rental prices](https://everxcloud.ai/en/pricing?utm_source=github&utm_medium=social&utm_campaign=mcp).
+
 ## How it works
 
 The package has no dependency. It forwards each message of your AI client to `https://everxcloud.ai/mcp` and prints the answer. Nothing is stored.
